@@ -1,0 +1,5 @@
+{
+  "name": "YouTube Channel Scraper_FINAL",
+  "description": "An application to automatically fetch and scrape metadata and content from the latest videos of a specified YouTube channel. Users can define the number of videos (1-100) and download the combined results as a single CSV file.",
+  "requestFramePermissions": []
+}
